@@ -2,6 +2,7 @@
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Taxa Obrigatória</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -17,30 +18,33 @@ body {
 .topbar {
     background: linear-gradient(90deg, #ff007a, #d81b72);
     color: white;
-    padding: 14px 20px;
+    padding: 14px 16px;
     display: flex;
     justify-content: space-between;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
+    flex-wrap: wrap;
+    gap: 6px;
 }
 
 /* CONTAINER */
 .wrapper {
     display: flex;
     justify-content: center;
-    margin-top: 40px;
+    padding: 20px;
 }
 
 .container {
-    width: 700px;
+    width: 100%;
+    max-width: 700px;
     background: #fff;
     border-radius: 18px;
-    padding: 25px;
+    padding: 20px;
 }
 
 /* TÍTULO */
 .title {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 800;
     color: #1d1d1f;
     margin-bottom: 15px;
@@ -50,7 +54,7 @@ body {
 .box {
     border: 1px solid #ffd1e6;
     background: #fff5fa;
-    padding: 15px;
+    padding: 14px;
     border-radius: 12px;
     margin-bottom: 20px;
 }
@@ -78,7 +82,7 @@ body {
 }
 
 .valor {
-    font-size: 42px;
+    font-size: 32px;
     font-weight: 800;
     color: #ff007a;
 }
@@ -130,6 +134,21 @@ body {
     color: #999;
     margin-top: 20px;
 }
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .title {
+        font-size: 18px;
+    }
+
+    .valor {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 16px;
+    }
+}
 </style>
 </head>
 
@@ -165,7 +184,6 @@ Para liberar seu relatório de crédito, é obrigatório quitar a taxa de emiss�
 <div class="small">Clique para gerar o QR Code/Cópia e Cola (PIX) e concluir a regularização.</div>
 </div>
 
-<!-- LINK EDITÁVEL -->
 <a href="https://pay.limpanomefeiraoicm.shop/z0qn35LnazNg98m">
 <button class="btn">Pagar taxa agora (PIX <span id="valor-botao">R$ 41,82</span>)</button>
 </a>
